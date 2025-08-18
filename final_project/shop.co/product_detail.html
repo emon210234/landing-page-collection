@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Detail Page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="bg-white border-gray-200 dark:bg-gray-900">
+      <div
+        class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4"
+      >
+        <a href="" class="flex space-x-3">
+          <span
+            class="self-center text-2xl font-extrabold whitespace-nowrap dark:text-white"
+          >
+            SHOP.CO
+          </span>
+        </a>
+        <div class="flex md:order-2">
+          <button
+            type="button"
+            data-collapse-toggle="navbar-search"
+            aria-controls="navbar-search"
+            aria-expanded="false"
+            class="md:hidden text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5 me-1"
+          >
+            <svg
+              class="w-5 h-5"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 20 20"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"
+              />
+            </svg>
+            <span class="sr-only">Search</span>
+          </button>
+          <div class="relative hidden md:block">
+            <div
+              class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none"
+            >
+              <svg
+                class="w-4 h-4 text-gray-500 dark:text-gray-400"
+                aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"
+                />
+              </svg>
+              <span class="sr-only">Search icon</span>
+            </div>
+            <input
+              type="text"
+              id="search-navbar"
+              class="block w-full p-2 ps-10 text-sm text-gray-900 border border-gray-300 rounded-lg bg-gray-50 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"
+              placeholder="Search..."
+            />
+          </div>
+          <button
+            data-collapse-toggle="navbar-search"
+            type="button"
+            class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+            aria-controls="navbar-search"
+            aria-expanded="false"
+          >
+            <span class="sr-only">Open main menu</span>
+            <svg
+              class="w-5 h-5"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 17 14"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M1 1h15M1 7h15M1 13h15"
+              />
+            </svg>
+          </button>
+        </div>
+        <div
+          class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1"
+          id="navbar-search"
+        >
+          <div class="relative mt-3 md:hidden">
+            <div
+              class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none"
+            >
+              <svg
+                class="w-4 h-4 text-gray-500 dark:text-gray-400"
+                aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"
+                />
+              </svg>
+            </div>
+            <input
+              type="text"
+              id="search-navbar"
+              class="block w-full p-2 ps-10 text-sm text-gray-900 border border-gray-300 rounded-lg bg-gray-50 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"
+              placeholder="Search..."
+            />
+          </div>
+          <ul
+            class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700"
+          >
+            <li>
+              <a
+                href="#"
+                class="block py-2 px-3 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:p-0 md:dark:text-blue-500"
+                aria-current="page"
+              >
+                Home
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"
+              >
+                About
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"
+              >
+                Services
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Showcase -->
+    <section>
+      <div class="flex space-y-6 flex-col m-5">
+        <div>
+          <img
+            class="w-full h-auto object-contain"
+            src="assets/product_detail/image 1.png"
+            alt=""
+          />
+        </div>
+
+        <div class="flex gap-6">
+          <img class="flex-1" src="assets/product_detail/image 2.png" alt="" />
+          <img class="flex-1" src="assets/product_detail/image 5.png" alt="" />
+          <img class="flex-1" src="assets/product_detail/image 6.png" alt="" />
+        </div>
+
+        <div class="text-4xl mt-5 font-extrabold">
+          <h1>ONE LIFE GRAPHIC T-SHIRT</h1>
+        </div>
+
+        <div class="icons text-2xl text-orange-300">
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+
+          <span class="text-black">
+              5/<span class="font-extralight">5</span>
+          </span>
+        </div>
+
+        <div class="flex gap-5">
+            <h1 class=" text-4xl font-extrabold">
+                $260
+            </h1>
+
+            <strike class=" text-4xl font-semibold opacity-30">$300</strike>
+
+            <button class="text-xl rounded-full bg-red-100 px-4 text-red-700">
+                -40%
+            </button>
+        </div>
+
+        <p class="text-xl font-extralight mr-5">
+            This graphic t-shirt which is perfect 
+            for any occasion. Crafted from a soft and 
+            breathable fabric, it offers superior
+            comfort and style.
+        </p>
+
+        <div>
+            <hr class="mb-5 opacity-30">
+            <p class="text-xl font-extralight">
+                Select Colors 
+            </p>
+
+            <span class="mt-5 flex w-1/2 justify-start gap-4">
+                <button class="bg-indigo-950 text-white basis-sm rounded-full aspect-square">
+                    <i class="fa fa-check"></i>
+                </button>
+
+                <button class="bg-pink-900 text-white basis-sm rounded-full aspect-square">
+                </button>
+
+                <button class="bg-cyan-950 text-white basis-sm rounded-full aspect-square">
+                </button>
+            </span>
+        </div>
+
+        <div>
+            <hr class="my-5 border opacity-30">
+            <p class="text-xl font-extralight">
+                Choose Size
+            </p>
+            <div class="flex font-light space-x-4 justify-between flex-wrap mt-5">
+                <button class="bg-gray-200 p-3 flex-1 rounded-full">
+                    Small
+                </button>
+
+                <button class="bg-gray-200 flex-1 p-3 rounded-full">
+                    Medium
+                </button>
+
+                <button class="bg-black flex-1 text-white p-3 rounded-full">
+                    Large
+                </button>
+
+                <button class="bg-gray-200 flex-1 p-3 rounded-full">
+                    X-Large
+                </button>
+            </div>
+
+        </div>
+
+        <hr class="my-5 border opacity-30">
+
+        <div class="flex mt-3 justify-start gap-4">
+            <div class="flex gap-6 bg-gray-200 w-fit px-6 py-3 rounded-full">
+                <button class="text-2xl font-light">
+                    -
+                </button>
+
+                <button class="text-xl">
+                    1
+                </button>
+
+                <button class="text-2xl">
+                    +
+                </button>
+            </div>
+
+            <div class="px-6 py-3 text-center bg-black text-white rounded-full flex justify-center flex-1">
+                <button class="">
+                    Add to Cart
+                </button>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT REVIEW -->
+    
+    <section class="mx-5 my-15 flex flex-col">
+        <div class="flex text-xl justify-between">
+            <div>
+                <p class="font-extralight">
+                    Product Details
+                    <hr class="border opacity-30">
+                </p>
+            </div>
+
+            <div>
+                <p class="">
+                    Rating & Reviews
+                    <hr class="border">
+                </p>
+            </div>
+
+            <div class="">
+                <p class="font-extralight">
+                    FAQs
+                    <hr class="border opacity-30">
+                </p>
+            </div>
+        </div>
+
+        <div class="flex my-10 items-center gap-4">
+            <h1 class="mr-auto">
+                All Reviews <span class="font-extralight">(451)</span>
+            </h1>
+
+            <div class="bg-gray-200 rounded-full p-2">
+                <img src="assets/product_detail/Frame.png" alt="">
+            </div>
+
+            <div class="bg-black text-white rounded-full p-4">
+                <button>
+                    Write a Review
+                </button>
+            </div>
+        </div>
+
+        <div
+        class="flex flex-col gap-2 mx-4 my-5 border-gray-300 border-1 rounded-2xl p-4"
+      >
+        <div class="text-orange-300">
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+        </div>
+        <div class="flex gap-2">
+            <h2 class="font-semibold">Samantha D.</h2>
+            <button class="bg-green-700 text-white w-6 h-6 rounded-full aspect-square">
+                    <i class="fa fa-check"></i>
+              </button>
+        </div>
+        <p class="font-extralight">
+          "The t-shirt exceeded my expectations! The Colors
+          are vibrant and the print quality is top-notch. 
+          Being a UI/UX designer myself, I'm quite picky 
+          about aesthetics, and this t-shirt definitely 
+          gets a thumbs up from me."
+        </p>
+
+        <p>
+            Posted on August 15, 2023
+        </p>
+      </div>
+
+      <div
+        class="flex flex-col gap-2 mx-4 my-5 border-gray-300 border-1 rounded-2xl p-4"
+      >
+        <div class="text-orange-300">
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+        </div>
+        <div class="flex gap-2">
+            <h2 class="font-semibold">Alex M.</h2>
+            <button class="bg-green-700 text-white w-6 h-6 rounded-full aspect-square">
+                    <i class="fa fa-check"></i>
+              </button>
+        </div>
+        <p class="font-extralight">
+          "I absolutely love this t-shirt! The design is unique
+          and the fabric so comfortable. As a fellow designer
+          , I appreciate the attention to detail. It's become 
+          my favorite go-to-shirt"
+        </p>
+
+        <p>
+            Posted on August 14, 2023
+        </p>
+      </div>
+
+      <div
+        class="flex flex-col gap-2 mx-4 my-5 border-gray-300 border-1 rounded-2xl p-4"
+      >
+        <div class="text-orange-300">
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star-half-alt"></i>
+          
+        </div>
+        <div class="flex gap-2">
+            <h2 class="font-semibold">Ethan R.</h2>
+            <button class="bg-green-700 text-white w-6 h-6 rounded-full aspect-square">
+                    <i class="fa fa-check"></i>
+              </button>
+        </div>
+        <p class="font-extralight">
+          "This t-shirt is a must-have for anyone for 
+          anyone who appreciates good design. The 
+          minimalistic yet stylish pattern caught my eye,
+          and the fit is perfect. I can see the designer's 
+          touch in every aspect of this shirt."
+        </p>
+
+        <p>
+            Posted on August 16, 2023.
+        </p>
+      </div>
+
+      <div class="border border-gray-400 w-fit p-3 rounded-full self-center">
+        <button>
+            Load More Reviews
+        </button>
+      </div>
+    </section>
+
+    <!-- SUGGESTION -->
+
+    <section class="suggestion flex flex-col">
+      <h1 class="text-5xl mx-5 my-20 font-extrabold text-center self-center">YOU MIGHT ALSO LIKE</h1>
+
+      <div class="preview flex flex-col items-center gap-10">
+        <div class="flex flex-col gap-3 items-center">
+          <div>
+            <img src="assets/suggestions/Frame 60.png" alt="" />
+          </div>
+          <h2 class="font-semibold">Vertical Stripped Shirt</h2>
+          <div class="text-orange-300">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <span class="text-black">
+              5/<span class="font-extralight">5</span>
+            </span>
+          </div>
+          <div class="flex gap-5">
+            <h1 class=" text-xl font-extrabold">
+                $260
+            </h1>
+
+            <strike class=" text-xl font-semibold opacity-30">$300</strike>
+
+            <button class="text-xl rounded-full bg-red-100 px-4 text-red-700">
+                -40%
+            </button>
+        </div>
+        </div>
+
+        <div>
+          <div class="flex flex-col gap-3 items-center">
+            <img src="assets/suggestions/Frame 61.png" alt="" />
+            <h2 class="font-semibold">Courage Graphic T-shirt</h2>
+            <div class="text-orange-300">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-regular"></i>
+              <span class="text-black">
+                4/<span class="font-extralight">5</span>
+              </span>
+            </div>
+
+            <div class="flex gap-5">
+            <h1 class=" text-xl font-extrabold">
+                $260
+            </h1>
+
+            <strike class=" text-xl font-semibold opacity-30">$300</strike>
+
+            <button class="text-xl rounded-full bg-red-100 px-4 text-red-700">
+                -40%
+            </button>
+
+        </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <section class="bg-black flex flex-col mx-4 p-5 pt-10 rounded-3xl my-20">
+      <h1 class="text-4xl text-white font-extrabold">
+        STAY UP TO DATE ABOUT OUR LATEST OFFERS
+      </h1>
+      <div class="flex flex-col gap-4 mt-10">
+        <input
+          class="bg-white text-center rounded-full p-3"
+          type="email"
+          name="email"
+          id="email"
+          placeholder="Enter your email address"
+        />
+        <button class="bg-white text-black p-3 rounded-full">
+          Subscribe to Newsletter
+        </button>
+      </div>
+
+      
+    </section>
+
+    <!-- FOOTER -->
+
+    <section>
+      <div class="p-2 mx-2 space-y-4">
+        <h1 class="text-3xl font-extrabold">SHOP.CO</h1>
+        <p class="font-extralight">
+          We have clothes that suits your style and which you're proud to wear.
+          From women to men.
+        </p>
+        <div class="text-black-300 space-x-3 text-lg">
+          <span class="border-1 rounded-full p-1"
+            ><i class="fa-brands fa-facebook"></i
+          ></span>
+          <span class="border-1 rounded-full p-1"
+            ><i class="fa-brands fa-instagram"></i
+          ></span>
+          <span class="border-1 rounded-full p-1"
+            ><i class="fa-brands fa-twitter"></i
+          ></span>
+          <span class="border-1 rounded-full p-1"
+            ><i class="fa-brands fa-github"></i
+          ></span>
+        </div>
+        <div class="flex mt-10 relative">
+          <div class="flex flex-col gap-3">
+            <h1 class="text-xl font-semibold">COMPANY</h1>
+            <p class="text-md font-extralight">About</p>
+            <p class="text-md font-extralight">Features</p>
+            <p class="text-md font-extralight">Works</p>
+            <p class="text-md font-extralight">Career</p>
+          </div>
+          <div class="flex flex-col gap-3 absolute right-7">
+            <h1 class="text-xl font-semibold">HELP</h1>
+            <p class="text-md font-extralight">Customer Support</p>
+            <p class="text-md font-extralight">Delivery Details</p>
+            <p class="text-md font-extralight">Terms & Conditions</p>
+            <p class="text-md font-extralight">Privacy Policy</p>
+          </div>
+        </div>
+        <div class="flex mt-10 relative">
+          <div class="flex flex-col gap-3">
+            <h1 class="text-xl font-semibold">FAQ</h1>
+            <p class="text-md font-extralight">About</p>
+            <p class="text-md font-extralight">Features</p>
+            <p class="text-md font-extralight">Works</p>
+            <p class="text-md font-extralight">Career</p>
+          </div>
+          <div class="flex flex-col gap-3 absolute right-7">
+            <h1 class="text-xl font-semibold">HELP</h1>
+            <p class="text-md font-extralight">Customer Support</p>
+            <p class="text-md font-extralight">Delivery Details</p>
+            <p class="text-md font-extralight">Terms & Conditions</p>
+            <p class="text-md font-extralight">Privacy Policy</p>
+          </div>
+        </div>
+        <div class="mt-10 font-extralight text-center">
+          Shop.co @ 2000-2023, All Right Reserved
+        </div>
+        <div class="flex justify-center">
+          <img src="assets/footer/Frame 53.png" alt="" />
+        </div>
+      </div>
+    </section>
+    
+  </body>
+</html>
