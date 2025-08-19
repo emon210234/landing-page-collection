@@ -16,159 +16,61 @@
     />
   </head>
   <body>
-    <!-- Navbar -->
-    <nav class="bg-white border-gray-200 dark:bg-gray-900">
-      <div
-        class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4"
-      >
-        <a href="" class="flex space-x-3">
-          <span
-            class="self-center text-2xl font-extrabold whitespace-nowrap dark:text-white"
-          >
-            SHOP.CO
-          </span>
-        </a>
-        <div class="flex md:order-2">
-          <button
-            type="button"
-            data-collapse-toggle="navbar-search"
-            aria-controls="navbar-search"
-            aria-expanded="false"
-            class="md:hidden text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5 me-1"
-          >
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
             <svg
-              class="w-5 h-5"
-              aria-hidden="true"
               xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
               fill="none"
-              viewBox="0 0 20 20"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
             >
               <path
-                stroke="currentColor"
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 stroke-width="2"
-                d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"
+                d="M4 6h16M4 12h8m-8 6h16"
               />
             </svg>
-            <span class="sr-only">Search</span>
-          </button>
-          <div class="relative hidden md:block">
-            <div
-              class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none"
-            >
-              <svg
-                class="w-4 h-4 text-gray-500 dark:text-gray-400"
-                aria-hidden="true"
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 20 20"
-              >
-                <path
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"
-                />
-              </svg>
-              <span class="sr-only">Search icon</span>
-            </div>
-            <input
-              type="text"
-              id="search-navbar"
-              class="block w-full p-2 ps-10 text-sm text-gray-900 border border-gray-300 rounded-lg bg-gray-50 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"
-              placeholder="Search..."
-            />
-          </div>
-          <button
-            data-collapse-toggle="navbar-search"
-            type="button"
-            class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
-            aria-controls="navbar-search"
-            aria-expanded="false"
-          >
-            <span class="sr-only">Open main menu</span>
-            <svg
-              class="w-5 h-5"
-              aria-hidden="true"
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 17 14"
-            >
-              <path
-                stroke="currentColor"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M1 1h15M1 7h15M1 13h15"
-              />
-            </svg>
-          </button>
-        </div>
-        <div
-          class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1"
-          id="navbar-search"
-        >
-          <div class="relative mt-3 md:hidden">
-            <div
-              class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none"
-            >
-              <svg
-                class="w-4 h-4 text-gray-500 dark:text-gray-400"
-                aria-hidden="true"
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 20 20"
-              >
-                <path
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"
-                />
-              </svg>
-            </div>
-            <input
-              type="text"
-              id="search-navbar"
-              class="block w-full p-2 ps-10 text-sm text-gray-900 border border-gray-300 rounded-lg bg-gray-50 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"
-              placeholder="Search..."
-            />
           </div>
           <ul
-            class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700"
+            tabindex="0"
+            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
+            <li><a href="./index.html">Home</a></li>
             <li>
-              <a
-                href="#"
-                class="block py-2 px-3 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:p-0 md:dark:text-blue-500"
-                aria-current="page"
-              >
-                Home
-              </a>
+              <a>Product</a>
+              <ul class="p-2">
+                <li><a href="./product_detail.html">Details</a></li>
+                <li><a href="./category_page.html">Category</a></li>
+              </ul>
             </li>
-            <li>
-              <a
-                href="#"
-                class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"
-              >
-                About
-              </a>
-            </li>
-            <li>
-              <a
-                href="#"
-                class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"
-              >
-                Services
-              </a>
-            </li>
+            <li><a href="./cart.html">Cart</a></li>
           </ul>
         </div>
+        <a class="btn btn-ghost text-xl">SHOP.CO</a>
       </div>
-    </nav>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="./index.html">Home</a></li>
+          <li>
+            <details>
+              <summary>Product</summary>
+              <ul class="p-2">
+                <li><a href="./product_detail.html">Details</a></li>
+                <li><a href="./category_page.html">Category</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="./cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a class="btn">Button</a>
+      </div>
+    </div>
 
     <!-- Hero Section -->
     <section class="bg-[#f2f0f1]">
@@ -180,8 +82,8 @@
             </h1>
             <p class="p-3 font-extralight my-4 xl:text-left xl:text-2xl">
               Browse through our diverse range of meticulously crafted garments,
-              designed to bring out your individuality and cater to your sense of
-              style.
+              designed to bring out your individuality and cater to your sense
+              of style.
             </p>
             <div class="flex flex-col px-4 xl:mt-10 xl:self-start">
               <button
@@ -191,7 +93,9 @@
               </button>
             </div>
             <!-- Statistics -->
-            <div class="flex flex-wrap my-4 xl:mt-10 xl:text-2xl justify-center gap-6 xl:self-start">
+            <div
+              class="flex flex-wrap my-4 xl:mt-10 xl:text-2xl justify-center gap-6 xl:self-start"
+            >
               <div class="font-extralight">
                 <span class="text-3xl font-semibold">200+ </span> <br />
                 International Brands
@@ -215,18 +119,31 @@
           </div>
         </div>
         <div>
-          <div class="bg-black flex flex-wrap gap-5 xl:space-x-30 justify-center py-10">
-            <img class="" src="assets/hero_section/brand_list/Group.png" alt="" />
-            <img class=""
+          <div
+            class="bg-black flex flex-wrap gap-5 xl:space-x-30 justify-center py-10"
+          >
+            <img
+              class=""
+              src="assets/hero_section/brand_list/Group.png"
+              alt=""
+            />
+            <img
+              class=""
               src="assets/hero_section/brand_list/zara-logo-1 1.png"
               alt=""
             />
-            <img class="" src="assets/hero_section/brand_list/Group-1.png" alt="" />
-            <img class=""
+            <img
+              class=""
+              src="assets/hero_section/brand_list/Group-1.png"
+              alt=""
+            />
+            <img
+              class=""
               src="assets/hero_section/brand_list/gucci-logo-1 1.png"
               alt=""
             />
-            <img class=""
+            <img
+              class=""
               src="assets/hero_section/brand_list/prada-logo-1 1.png"
               alt=""
             />
@@ -234,13 +151,16 @@
         </div>
       </div>
     </section>
-    
+
     <!-- NEW ARRIVAL -->
     <section class="new-arrival flex flex-col">
-      <h1 class="text-5xl my-20 xl:mt-30 font-extrabold self-center">NEW ARRIVALS</h1>
+      <h1 class="text-5xl my-20 xl:mt-30 font-extrabold self-center">
+        NEW ARRIVALS
+      </h1>
 
-      <div class="preview flex flex-col items-center gap-10 xl:flex xl:flex-row xl:mx-15 xl:justify-center
-            xl:relative xl:p-10">
+      <div
+        class="preview flex flex-col items-center gap-10 xl:flex xl:flex-row xl:mx-15 xl:justify-center xl:relative xl:p-10"
+      >
         <div class="flex flex-col gap-3 items-center">
           <div>
             <img src="assets/new_arrival/Frame 32.png" alt="" />
@@ -352,13 +272,12 @@
             <span class="font-semibold text-3xl"> $250 </span>
           </div>
         </div>
-        
       </div>
       <button
-          class="font-semibold border-gray-500 border-1 mt-10 p-5 rounded-full self-stretch mx-8 xl:mx-200"
-        >
-          View All
-        </button>
+        class="font-semibold border-gray-500 border-1 mt-10 p-5 rounded-full self-stretch mx-8 xl:mx-200"
+      >
+        View All
+      </button>
     </section>
 
     <!-- TOP SELLING -->
@@ -366,7 +285,9 @@
     <section class="top-selling flex flex-col">
       <h1 class="text-5xl my-20 font-extrabold self-center">TOP SELLING</h1>
 
-      <div class="preview flex flex-col items-center gap-10 xl:flex xl:flex-row xl:mx-15 xl:justify-center">
+      <div
+        class="preview flex flex-col items-center gap-10 xl:flex xl:flex-row xl:mx-15 xl:justify-center"
+      >
         <div class="flex flex-col gap-3 items-center">
           <div>
             <img src="assets/top_selling/Frame 60.png" alt="" />
@@ -403,37 +324,64 @@
             <span class="font-semibold text-3xl"> $145 </span>
           </div>
         </div>
-           
       </div>
       <button
-          class="font-semibold border-gray-500 border-1 p-5 rounded-full mt-10 self-stretch mx-8 xl:mx-200 xl:mt-10"
-        >
-          View All
-        </button> 
+        class="font-semibold border-gray-500 border-1 p-5 rounded-full mt-10 self-stretch mx-8 xl:mx-200 xl:mt-10"
+      >
+        View All
+      </button>
     </section>
 
     <!-- BROWSE DRESS STYLE -->
     <section>
-      <h1 class="text-5xl text-center mt-20 font-extrabold xl:mt-30">BROWSE BY DRESS STYLE</h1>
+      <h1 class="text-5xl text-center mt-20 font-extrabold xl:mt-30">
+        BROWSE BY DRESS STYLE
+      </h1>
       <div
         class="flex flex-col my-20 gap-8 bg-gray-100 py-8 mx-8 rounded-3xl max-sm:items-center"
       >
-        
-        <div class="xl:flex xl:justify-center xl:mx-150 xl:gap-20 max-sm:flex max-sm:flex-col max-sm:gap-10">
-          <div class="xl:w-1/3 xl:relative"><img class="xl:w-full xl:h-full xl:object-contain" src="assets/dress_style/Frame 32.png" alt="" /></div>
+        <div
+          class="xl:flex xl:justify-center xl:mx-150 xl:gap-20 max-sm:flex max-sm:flex-col max-sm:gap-10"
+        >
+          <div class="xl:w-1/3 xl:relative">
+            <img
+              class="xl:w-full xl:h-full xl:object-contain"
+              src="assets/dress_style/Frame 32.png"
+              alt=""
+            />
+          </div>
 
-          <div class="xl:w-2/3"><img class="xl:w-full xl:h-full xl:object-cover" src="assets/dress_style/Frame 106.png" alt="" /></div>
+          <div class="xl:w-2/3">
+            <img
+              class="xl:w-full xl:h-full xl:object-cover"
+              src="assets/dress_style/Frame 106.png"
+              alt=""
+            />
+          </div>
         </div>
-        <div class="xl:flex xl:justify-center xl:mx-150 xl:gap-20 max-sm:flex max-sm:flex-col max-sm:gap-10">
-          <div class="xl:w-2/3"><img class="xl:w-full xl:h-full xl:object-cover" src="assets/dress_style/Frame 107.png" alt="" /></div>
-          <div class="xl:w-1/3"><img class="xl:w-full h-full xl:object-contain" src="assets/dress_style/Frame 108.png" alt="" /></div>
+        <div
+          class="xl:flex xl:justify-center xl:mx-150 xl:gap-20 max-sm:flex max-sm:flex-col max-sm:gap-10"
+        >
+          <div class="xl:w-2/3">
+            <img
+              class="xl:w-full xl:h-full xl:object-cover"
+              src="assets/dress_style/Frame 107.png"
+              alt=""
+            />
+          </div>
+          <div class="xl:w-1/3">
+            <img
+              class="xl:w-full h-full xl:object-contain"
+              src="assets/dress_style/Frame 108.png"
+              alt=""
+            />
+          </div>
         </div>
       </div>
     </section>
 
     <!-- CLIENT REVIEW -->
     <section>
-
       <div class="flex mx-4 relative xl:justify-center">
         <div class="text-5xl font-extrabold xl:mt-30 xl:text-7xl">
           OUR HAPPY <br />
@@ -457,9 +405,9 @@
           </div>
           <h2 class="font-semibold">Sarah M.</h2>
           <p class="font-extralight">
-            "I'm blown away by the quality and style of the clotes I received from
-            Shop.co. from casual wear to elegant dresses, every piece I've bought
-            has exceeded my expectations."
+            "I'm blown away by the quality and style of the clotes I received
+            from Shop.co. from casual wear to elegant dresses, every piece I've
+            bought has exceeded my expectations."
           </p>
         </div>
 
@@ -473,9 +421,9 @@
           </div>
           <h2 class="font-semibold">Sarah M.</h2>
           <p class="font-extralight">
-            "I'm blown away by the quality and style of the clotes I received from
-            Shop.co. from casual wear to elegant dresses, every piece I've bought
-            has exceeded my expectations."
+            "I'm blown away by the quality and style of the clotes I received
+            from Shop.co. from casual wear to elegant dresses, every piece I've
+            bought has exceeded my expectations."
           </p>
         </div>
 
@@ -489,9 +437,9 @@
           </div>
           <h2 class="font-semibold">Sarah M.</h2>
           <p class="font-extralight">
-            "I'm blown away by the quality and style of the clotes I received from
-            Shop.co. from casual wear to elegant dresses, every piece I've bought
-            has exceeded my expectations."
+            "I'm blown away by the quality and style of the clotes I received
+            from Shop.co. from casual wear to elegant dresses, every piece I've
+            bought has exceeded my expectations."
           </p>
         </div>
 
@@ -505,21 +453,25 @@
           </div>
           <h2 class="font-semibold">Sarah M.</h2>
           <p class="font-extralight">
-            "I'm blown away by the quality and style of the clotes I received from
-            Shop.co. from casual wear to elegant dresses, every piece I've bought
-            has exceeded my expectations."
+            "I'm blown away by the quality and style of the clotes I received
+            from Shop.co. from casual wear to elegant dresses, every piece I've
+            bought has exceeded my expectations."
           </p>
         </div>
       </div>
     </section>
 
     <!-- CALL TO ACTION -->
-    <section class="bg-black flex flex-col mx-4 p-5 py-10 rounded-3xl my-20 xl:flex xl:flex-row xl:mx-30 xl:justify-center">
-      <h1 class="text-4xl text-white font-extrabold xl:text-6xl xl:w-1/2 xl:px-5">
+    <section
+      class="bg-black flex flex-col mx-4 p-5 py-10 rounded-3xl my-20 xl:flex xl:flex-row xl:mx-30 xl:justify-center"
+    >
+      <h1
+        class="text-4xl text-white font-extrabold xl:text-6xl xl:w-1/2 xl:px-5"
+      >
         STAY UP TO DATE ABOUT OUR LATEST OFFERS
       </h1>
 
-      <div class="flex flex-col gap-4 mt-10  xl:mt-0 xl:w-1/3">
+      <div class="flex flex-col gap-4 mt-10 xl:mt-0 xl:w-1/3">
         <input
           class="bg-white text-center rounded-full p-3 xl:w-"
           type="email"
@@ -539,8 +491,8 @@
         <div class="xl:flex xl:flex-col xl:gap-5 xl:w-1/5 flex flex-col gap-5">
           <h1 class="text-3xl font-extrabold xl:text-5xl">SHOP.CO</h1>
           <p class="font-extralight xl:text-xl">
-            We have clothes that suits your style and which you're proud to wear.
-            From women to men.
+            We have clothes that suits your style and which you're proud to
+            wear. From women to men.
           </p>
           <div class="text-black-300 space-x-3 text-lg xl:text-2xl">
             <span class="border-1 rounded-full p-1"
@@ -589,15 +541,14 @@
             <p class="text-md xl:text-xl font-extralight">Privacy Policy</p>
           </div>
         </div>
-        
       </div>
 
       <div class="mt-10 font-extralight text-center xl:mt-20 xl:text-xl">
-          Shop.co @ 2000-2023, All Right Reserved
-        </div>
-        <div class="flex justify-center">
-          <img src="assets/footer/Frame 53.png" alt="" />
-        </div>
+        Shop.co @ 2000-2023, All Right Reserved
+      </div>
+      <div class="flex justify-center">
+        <img src="assets/footer/Frame 53.png" alt="" />
+      </div>
     </section>
   </body>
 </html>
